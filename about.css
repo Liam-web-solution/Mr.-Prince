@@ -1,0 +1,898 @@
+/* About Page Specific Styles */
+
+:root {
+    --primary: #2563eb;
+    --accent: #D32F2F;
+    --dark: #1E1E1E;
+    --light: #F8F9FA;
+    --gray: #6C757D;
+    --light-gray: #E9ECEF;
+    --secondary: #FFC107;
+    --success: #28a745;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.15);
+    --transition: all 0.3s ease;
+}
+
+/* About Hero Section */
+.about-hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, rgba(0, 100, 0, 0.05) 0%, rgba(248, 249, 250, 1) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.about-hero-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-profile {
+    flex: 0 0 300px;
+}
+
+.profile-image {
+    position: relative;
+    text-align: center;
+}
+
+.profile-image img {
+    width: 80px;
+    height:  80px;
+    border-radius: 50%;
+   
+}
+
+.profile-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.about-hero-text {
+    flex: 1;
+}
+
+.about-hero-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: black;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.about-hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.about-hero-description {
+    font-size: 1.2rem;
+    color: var(--gray);
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.about-hero-actions {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-whatsapp {
+    background-color: rgb(150, 240, 16);
+    color: white;
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-tiktok {
+    background-color: #f73a3a;
+    color: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Stats Section */
+.about-stats {
+    padding: 70px 0;
+background-color: whitesmoke;
+    color: black;
+    position: relative;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color:slategrey;
+}
+
+.stat-description {
+    font-size: 0.95rem;
+color: rgb(116, 129, 141);
+    line-height: 1.4;
+}
+
+/* Story Section */
+.about-story {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--secondary);
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: var(--gray);
+    font-weight: 500;
+}
+
+.story-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.story-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgb(105, 124, 143);
+}
+
+.story-paragraph {
+    margin-bottom: 25px;
+}
+
+.philosophy-box {
+    background: var(--light);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: var(--shadow);
+}
+
+.philosophy-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: black;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.philosophy-list {
+    list-style: none;
+}
+
+.philosophy-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.philosophy-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.philosophy-item i {
+    width: 50px;
+    height: 50px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.philosophy-item strong {
+    display: block;
+    font-size: 1.1rem;
+    color: var(--dark);
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.philosophy-item p {
+    color: var(--gray);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Expertise Section */
+.about-expertise {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.expertise-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 1px solid var(--light-gray);
+}
+
+.expertise-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary);
+}
+
+.expertise-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary), #004d00);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 2rem;
+    color: white;
+}
+
+.expertise-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: black;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.expertise-description {
+    color: var(--gray);
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.expertise-list {
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+}
+
+.expertise-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--light-gray);
+    color: var(--dark);
+    font-size: 0.95rem;
+    position: relative;
+    padding-left: 25px;
+}
+
+.expertise-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.expertise-list li:last-child {
+    border-bottom: none;
+}
+
+/* Testimonials Section */
+.about-testimonials {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.testimonials-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background: var(--light);
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.testimonial-content {
+    flex: 1;
+    margin-bottom: 25px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: var(--gray);
+    line-height: 1.6;
+    font-size: 1.05rem;
+    position: relative;
+    padding-left: 25px;
+}
+
+.testimonial-text:before {
+    content: '"';
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 3rem;
+    color: var(--primary);
+    opacity: 0.3;
+    font-family: serif;
+    line-height: 1;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid var(--light-gray);
+    padding-top: 20px;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.author-info {
+    flex: 1;
+}
+
+.author-name {
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.author-role {
+    color: var(--gray);
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .about-hero-content {
+        gap: 40px;
+    }
+    
+    .about-profile {
+        flex: 0 0 250px;
+    }
+    
+    .about-hero-title {
+        font-size: 3rem;
+    }
+    
+    .stats-grid,
+    .story-content,
+    .expertise-grid,
+    .testimonials-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+@media (max-width: 992px) {
+    .about-hero {
+        padding: 60px 0;
+    }
+    
+    .about-hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .about-profile {
+        flex: 0 0 auto;
+    }
+    
+    .profile-badge {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        margin-top: -15px;
+        display: inline-flex;
+    }
+    
+    .about-hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .about-hero-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .about-hero-description {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 2.3rem;
+    }
+    
+    .stat-number {
+        font-size: 2.8rem;
+    }
+    
+    .story-content {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 50px 0;
+    }
+    
+    .about-hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .about-hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .about-hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .story-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .expertise-grid,
+    .testimonials-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .philosophy-box {
+        padding: 30px;
+    }
+    
+    .expertise-card {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero {
+        padding: 40px 0;
+    }
+    
+    .about-hero-title {
+        font-size: 2rem;
+    }
+    
+    .about-hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .about-hero-description {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .stat-card {
+        padding: 25px 20px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .btn {
+        padding: 14px 25px;
+        font-size: 1rem;
+    }
+    
+    .philosophy-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .philosophy-item i {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero {
+        padding: 30px 0;
+    }
+    
+    .about-hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .about-hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .story-paragraph {
+        font-size: 1rem;
+    }
+    
+    .profile-img {
+        max-width: 200px;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .expertise-card {
+        padding: 25px 20px;
+    }
+    
+    .expertise-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 1.8rem;
+    }
+    
+    .expertise-title {
+        font-size: 1.3rem;
+    }
+    
+    .testimonial-card {
+        padding: 25px;
+    }
+    
+    .testimonial-text {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 375px) {
+    /* iPhone 4 and small devices */
+    .about-hero-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        font-size: 1.4rem;
+    }
+    
+    .profile-img {
+        max-width: 180px;
+        border-width: 6px;
+    }
+    
+    .profile-badge {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    
+    .stat-card {
+        padding: 20px 15px;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-label {
+        font-size: 1rem;
+    }
+    
+    .stat-description {
+        font-size: 0.85rem;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .philosophy-box {
+        padding: 25px 20px;
+    }
+    
+    .philosophy-title {
+        font-size: 1.5rem;
+    }
+    
+    .expertise-card {
+        padding: 20px 15px;
+    }
+    
+    .expertise-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .expertise-title {
+        font-size: 1.2rem;
+    }
+    
+    .expertise-description {
+        font-size: 0.9rem;
+    }
+    
+    .expertise-list li {
+        font-size: 0.85rem;
+        padding: 8px 0;
+        padding-left: 20px;
+    }
+    
+    .testimonial-card {
+        padding: 20px;
+    }
+    
+    .testimonial-text {
+        font-size: 0.95rem;
+        padding-left: 20px;
+    }
+    
+    .testimonial-text:before {
+        font-size: 2.5rem;
+    }
+    
+    .author-avatar {
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+    
+    .author-name {
+        font-size: 1rem;
+    }
+    
+    .author-role {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 320px) {
+    /* iPhone 4 specific */
+    .container {
+        padding: 0 10px;
+    }
+    
+    .about-hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .about-hero-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .about-hero-description {
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+    
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .profile-img {
+        max-width: 150px;
+    }
+    
+    .profile-badge {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .btn {
+        padding: 10px 15px;
+        font-size: 0.85rem;
+    }
+    
+    .philosophy-item i {
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+    
+    .philosophy-item strong {
+        font-size: 1rem;
+    }
+    
+    .philosophy-item p {
+        font-size: 0.85rem;
+    }
+    
+    .expertise-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 1.3rem;
+    }
+    
+    .expertise-title {
+        font-size: 1.1rem;
+    }
+    
+    .expertise-description {
+        font-size: 0.85rem;
+    }
+    
+    .expertise-list li {
+        font-size: 0.8rem;
+    }
+    
+    .testimonial-text {
+        font-size: 0.9rem;
+    }
+    
+    .testimonial-text:before {
+        font-size: 2rem;
+    }
+    
+    .author-avatar {
+        width: 40px;
+        height: 40px;
+    }
+}
